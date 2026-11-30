@@ -1,0 +1,8 @@
+{
+  "name": "jp-epaper-epub",
+  "version": "0.2.1",
+  "description": "把日文 EPUB 小說做成日中對照 EPUB（每段日文下接中文翻譯與難字讀音），給電子書閱讀器學日文用",
+  "author": {
+    "name": "Roy"
+  }
+}

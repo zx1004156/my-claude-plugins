@@ -13,6 +13,11 @@
       "name": "japanese-study",
       "source": "./plugins/japanese-study",
       "description": "Roy 的日文學習工具"
+    },
+    {
+      "name": "jp-epaper-epub",
+      "source": "./plugins/jp-epaper-epub",
+      "description": "日文 EPUB → 日中對照 EPUB（電子書閱讀器用）"
     }
   ]
 }
